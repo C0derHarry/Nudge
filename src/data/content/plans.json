@@ -1,0 +1,358 @@
+{
+  "version": 1,
+  "plans": [
+    {
+      "id": "bw-beginner-2day",
+      "name": "Easy Start",
+      "description": "Two gentle full-body sessions a week. Just enough to build the habit.",
+      "goal": ["lose", "tone", "build", "move"],
+      "level": "beginner",
+      "days_per_week": 2,
+      "equipment": "none",
+      "session_minutes": 15,
+      "version": 1,
+      "sessions": [
+        {
+          "name": "Session A",
+          "focus_area": "Full Body",
+          "blocks": [
+            { "exerciseId": "bodyweight-squat", "sets": 2, "reps": 8, "rest": 60 },
+            { "exerciseId": "push-up", "sets": 2, "reps": 6, "rest": 60 },
+            { "exerciseId": "glute-bridge", "sets": 2, "reps": 10, "rest": 60 },
+            { "exerciseId": "plank", "sets": 1, "seconds": 15, "rest": 45 }
+          ]
+        },
+        {
+          "name": "Session B",
+          "focus_area": "Move & Core",
+          "blocks": [
+            { "exerciseId": "jumping-jack", "sets": 2, "seconds": 30, "rest": 45 },
+            { "exerciseId": "lunge", "sets": 2, "reps": 6, "rest": 60 },
+            { "exerciseId": "bicycle-crunch", "sets": 2, "reps": 8, "rest": 45 },
+            { "exerciseId": "plank", "sets": 1, "seconds": 15, "rest": 45 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bw-beginner-3day",
+      "name": "Fresh Start",
+      "description": "Three manageable sessions a week. The ideal pace to build a lasting habit.",
+      "goal": ["lose", "tone", "build", "move"],
+      "level": "beginner",
+      "days_per_week": 3,
+      "equipment": "none",
+      "session_minutes": 20,
+      "version": 1,
+      "sessions": [
+        {
+          "name": "Session A",
+          "focus_area": "Full Body",
+          "blocks": [
+            { "exerciseId": "bodyweight-squat", "sets": 2, "reps": 10, "rest": 60 },
+            { "exerciseId": "push-up", "sets": 2, "reps": 8, "rest": 60 },
+            { "exerciseId": "glute-bridge", "sets": 2, "reps": 10, "rest": 60 },
+            { "exerciseId": "plank", "sets": 2, "seconds": 15, "rest": 45 }
+          ]
+        },
+        {
+          "name": "Session B",
+          "focus_area": "Lower Body",
+          "blocks": [
+            { "exerciseId": "lunge", "sets": 2, "reps": 8, "rest": 60 },
+            { "exerciseId": "bodyweight-squat", "sets": 2, "reps": 12, "rest": 60 },
+            { "exerciseId": "glute-bridge", "sets": 2, "reps": 12, "rest": 45 },
+            { "exerciseId": "mountain-climber", "sets": 1, "seconds": 20, "rest": 45 }
+          ]
+        },
+        {
+          "name": "Session C",
+          "focus_area": "Upper & Core",
+          "blocks": [
+            { "exerciseId": "push-up", "sets": 2, "reps": 8, "rest": 60 },
+            { "exerciseId": "tricep-dip", "sets": 2, "reps": 8, "rest": 60 },
+            { "exerciseId": "bicycle-crunch", "sets": 2, "reps": 10, "rest": 45 },
+            { "exerciseId": "superman", "sets": 2, "reps": 8, "rest": 45 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bw-beginner-4day",
+      "name": "Solid Start",
+      "description": "Four short sessions targeting different areas each day.",
+      "goal": ["lose", "tone", "build", "move"],
+      "level": "beginner",
+      "days_per_week": 4,
+      "equipment": "none",
+      "session_minutes": 20,
+      "version": 1,
+      "sessions": [
+        {
+          "name": "Session A",
+          "focus_area": "Lower Body",
+          "blocks": [
+            { "exerciseId": "bodyweight-squat", "sets": 3, "reps": 10, "rest": 60 },
+            { "exerciseId": "glute-bridge", "sets": 3, "reps": 10, "rest": 60 },
+            { "exerciseId": "lunge", "sets": 2, "reps": 8, "rest": 60 }
+          ]
+        },
+        {
+          "name": "Session B",
+          "focus_area": "Upper Body",
+          "blocks": [
+            { "exerciseId": "push-up", "sets": 3, "reps": 8, "rest": 60 },
+            { "exerciseId": "tricep-dip", "sets": 2, "reps": 8, "rest": 60 },
+            { "exerciseId": "plank", "sets": 2, "seconds": 20, "rest": 45 }
+          ]
+        },
+        {
+          "name": "Session C",
+          "focus_area": "Core & Cardio",
+          "blocks": [
+            { "exerciseId": "mountain-climber", "sets": 2, "seconds": 20, "rest": 45 },
+            { "exerciseId": "bicycle-crunch", "sets": 2, "reps": 10, "rest": 45 },
+            { "exerciseId": "jumping-jack", "sets": 2, "seconds": 30, "rest": 45 },
+            { "exerciseId": "plank", "sets": 2, "seconds": 20, "rest": 45 }
+          ]
+        },
+        {
+          "name": "Session D",
+          "focus_area": "Full Body",
+          "blocks": [
+            { "exerciseId": "bodyweight-squat", "sets": 2, "reps": 12, "rest": 60 },
+            { "exerciseId": "push-up", "sets": 2, "reps": 10, "rest": 60 },
+            { "exerciseId": "glute-bridge", "sets": 2, "reps": 12, "rest": 45 },
+            { "exerciseId": "superman", "sets": 2, "reps": 8, "rest": 45 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bw-returning-2day",
+      "name": "Restart Strong",
+      "description": "Two solid sessions to ease back in without feeling behind.",
+      "goal": ["lose", "tone", "build", "move"],
+      "level": "returning",
+      "days_per_week": 2,
+      "equipment": "none",
+      "session_minutes": 25,
+      "version": 1,
+      "sessions": [
+        {
+          "name": "Session A",
+          "focus_area": "Full Body A",
+          "blocks": [
+            { "exerciseId": "bodyweight-squat", "sets": 3, "reps": 15, "rest": 60 },
+            { "exerciseId": "push-up", "sets": 3, "reps": 12, "rest": 60 },
+            { "exerciseId": "glute-bridge", "sets": 3, "reps": 12, "rest": 60 },
+            { "exerciseId": "plank", "sets": 2, "seconds": 30, "rest": 45 }
+          ]
+        },
+        {
+          "name": "Session B",
+          "focus_area": "Full Body B",
+          "blocks": [
+            { "exerciseId": "lunge", "sets": 3, "reps": 10, "rest": 60 },
+            { "exerciseId": "tricep-dip", "sets": 3, "reps": 10, "rest": 60 },
+            { "exerciseId": "mountain-climber", "sets": 2, "seconds": 30, "rest": 45 },
+            { "exerciseId": "bicycle-crunch", "sets": 2, "reps": 12, "rest": 45 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bw-returning-3day",
+      "name": "Back in Action",
+      "description": "Three targeted sessions — lower, upper, and cardio — to rebuild your base.",
+      "goal": ["lose", "tone", "build", "move"],
+      "level": "returning",
+      "days_per_week": 3,
+      "equipment": "none",
+      "session_minutes": 25,
+      "version": 1,
+      "sessions": [
+        {
+          "name": "Session A",
+          "focus_area": "Lower Body",
+          "blocks": [
+            { "exerciseId": "bodyweight-squat", "sets": 3, "reps": 15, "rest": 60 },
+            { "exerciseId": "lunge", "sets": 3, "reps": 10, "rest": 60 },
+            { "exerciseId": "glute-bridge", "sets": 3, "reps": 15, "rest": 45 },
+            { "exerciseId": "wall-sit", "sets": 2, "seconds": 30, "rest": 60 }
+          ]
+        },
+        {
+          "name": "Session B",
+          "focus_area": "Upper & Core",
+          "blocks": [
+            { "exerciseId": "push-up", "sets": 3, "reps": 12, "rest": 60 },
+            { "exerciseId": "tricep-dip", "sets": 3, "reps": 10, "rest": 60 },
+            { "exerciseId": "plank", "sets": 3, "seconds": 30, "rest": 45 },
+            { "exerciseId": "bicycle-crunch", "sets": 3, "reps": 12, "rest": 45 }
+          ]
+        },
+        {
+          "name": "Session C",
+          "focus_area": "Total Body Cardio",
+          "blocks": [
+            { "exerciseId": "jumping-jack", "sets": 3, "seconds": 40, "rest": 40 },
+            { "exerciseId": "mountain-climber", "sets": 3, "seconds": 30, "rest": 40 },
+            { "exerciseId": "high-knee", "sets": 2, "seconds": 30, "rest": 40 },
+            { "exerciseId": "bodyweight-squat", "sets": 2, "reps": 15, "rest": 60 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bw-returning-4day",
+      "name": "Returning Strong",
+      "description": "Four focused sessions. Lower, upper, core, and a full-body finisher.",
+      "goal": ["lose", "tone", "build", "move"],
+      "level": "returning",
+      "days_per_week": 4,
+      "equipment": "none",
+      "session_minutes": 25,
+      "version": 1,
+      "sessions": [
+        {
+          "name": "Session A",
+          "focus_area": "Lower Power",
+          "blocks": [
+            { "exerciseId": "bodyweight-squat", "sets": 4, "reps": 15, "rest": 60 },
+            { "exerciseId": "lunge", "sets": 3, "reps": 12, "rest": 60 },
+            { "exerciseId": "glute-bridge", "sets": 3, "reps": 15, "rest": 45 },
+            { "exerciseId": "wall-sit", "sets": 2, "seconds": 40, "rest": 60 }
+          ]
+        },
+        {
+          "name": "Session B",
+          "focus_area": "Upper Strength",
+          "blocks": [
+            { "exerciseId": "push-up", "sets": 4, "reps": 12, "rest": 60 },
+            { "exerciseId": "tricep-dip", "sets": 3, "reps": 10, "rest": 60 },
+            { "exerciseId": "plank", "sets": 3, "seconds": 30, "rest": 45 },
+            { "exerciseId": "superman", "sets": 2, "reps": 10, "rest": 45 }
+          ]
+        },
+        {
+          "name": "Session C",
+          "focus_area": "Core & Mobility",
+          "blocks": [
+            { "exerciseId": "bicycle-crunch", "sets": 3, "reps": 15, "rest": 45 },
+            { "exerciseId": "dead-bug", "sets": 3, "reps": 8, "rest": 45 },
+            { "exerciseId": "mountain-climber", "sets": 2, "seconds": 30, "rest": 45 },
+            { "exerciseId": "inchworm", "sets": 2, "reps": 6, "rest": 60 }
+          ]
+        },
+        {
+          "name": "Session D",
+          "focus_area": "Full Body Circuit",
+          "blocks": [
+            { "exerciseId": "jumping-jack", "sets": 3, "seconds": 40, "rest": 40 },
+            { "exerciseId": "push-up", "sets": 3, "reps": 10, "rest": 45 },
+            { "exerciseId": "high-knee", "sets": 3, "seconds": 30, "rest": 40 },
+            { "exerciseId": "bodyweight-squat", "sets": 3, "reps": 15, "rest": 45 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bw-intermediate-3day",
+      "name": "Intermediate Edge",
+      "description": "Three challenging sessions to push your fitness forward.",
+      "goal": ["lose", "tone", "build", "move"],
+      "level": "intermediate",
+      "days_per_week": 3,
+      "equipment": "none",
+      "session_minutes": 30,
+      "version": 1,
+      "sessions": [
+        {
+          "name": "Session A",
+          "focus_area": "Lower Body Strength",
+          "blocks": [
+            { "exerciseId": "bodyweight-squat", "sets": 4, "reps": 20, "rest": 60 },
+            { "exerciseId": "lunge", "sets": 4, "reps": 12, "rest": 60 },
+            { "exerciseId": "glute-bridge", "sets": 3, "reps": 20, "rest": 45 },
+            { "exerciseId": "wall-sit", "sets": 3, "seconds": 45, "rest": 60 }
+          ]
+        },
+        {
+          "name": "Session B",
+          "focus_area": "Push & Core",
+          "blocks": [
+            { "exerciseId": "push-up", "sets": 4, "reps": 15, "rest": 60 },
+            { "exerciseId": "tricep-dip", "sets": 4, "reps": 12, "rest": 60 },
+            { "exerciseId": "inchworm", "sets": 3, "reps": 8, "rest": 60 },
+            { "exerciseId": "plank", "sets": 3, "seconds": 45, "rest": 45 }
+          ]
+        },
+        {
+          "name": "Session C",
+          "focus_area": "Power & Core",
+          "blocks": [
+            { "exerciseId": "jumping-jack", "sets": 4, "seconds": 45, "rest": 40 },
+            { "exerciseId": "mountain-climber", "sets": 3, "seconds": 40, "rest": 40 },
+            { "exerciseId": "bicycle-crunch", "sets": 3, "reps": 20, "rest": 45 },
+            { "exerciseId": "dead-bug", "sets": 3, "reps": 10, "rest": 45 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bw-intermediate-4day",
+      "name": "Intermediate Challenge",
+      "description": "Four high-quality sessions — strength, power, core, and full-body challenge.",
+      "goal": ["lose", "tone", "build", "move"],
+      "level": "intermediate",
+      "days_per_week": 4,
+      "equipment": "none",
+      "session_minutes": 30,
+      "version": 1,
+      "sessions": [
+        {
+          "name": "Session A",
+          "focus_area": "Lower Power",
+          "blocks": [
+            { "exerciseId": "bodyweight-squat", "sets": 4, "reps": 20, "rest": 60 },
+            { "exerciseId": "lunge", "sets": 4, "reps": 12, "rest": 60 },
+            { "exerciseId": "glute-bridge", "sets": 4, "reps": 20, "rest": 45 },
+            { "exerciseId": "step-up", "sets": 3, "reps": 12, "rest": 60 }
+          ]
+        },
+        {
+          "name": "Session B",
+          "focus_area": "Upper Strength",
+          "blocks": [
+            { "exerciseId": "push-up", "sets": 4, "reps": 15, "rest": 60 },
+            { "exerciseId": "tricep-dip", "sets": 4, "reps": 12, "rest": 60 },
+            { "exerciseId": "plank", "sets": 4, "seconds": 45, "rest": 45 },
+            { "exerciseId": "superman", "sets": 3, "reps": 12, "rest": 45 }
+          ]
+        },
+        {
+          "name": "Session C",
+          "focus_area": "HIIT Cardio",
+          "blocks": [
+            { "exerciseId": "jumping-jack", "sets": 4, "seconds": 45, "rest": 35 },
+            { "exerciseId": "mountain-climber", "sets": 4, "seconds": 40, "rest": 35 },
+            { "exerciseId": "high-knee", "sets": 4, "seconds": 35, "rest": 35 },
+            { "exerciseId": "bicycle-crunch", "sets": 3, "reps": 20, "rest": 45 }
+          ]
+        },
+        {
+          "name": "Session D",
+          "focus_area": "Full Body Challenge",
+          "blocks": [
+            { "exerciseId": "inchworm", "sets": 3, "reps": 10, "rest": 60 },
+            { "exerciseId": "bodyweight-squat", "sets": 4, "reps": 20, "rest": 45 },
+            { "exerciseId": "push-up", "sets": 3, "reps": 15, "rest": 45 },
+            { "exerciseId": "dead-bug", "sets": 3, "reps": 12, "rest": 45 },
+            { "exerciseId": "plank", "sets": 3, "seconds": 45, "rest": 45 }
+          ]
+        }
+      ]
+    }
+  ]
+}

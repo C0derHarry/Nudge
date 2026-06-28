@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "exercises": [
+    {
+      "id": "bodyweight-squat",
+      "name": "Bodyweight Squat",
+      "equipment": "none",
+      "muscle_groups": ["quads", "glutes", "hamstrings"],
+      "demo_asset": "exercises/bodyweight-squat.gif",
+      "cues": [
+        "Feet hip-width apart, toes slightly out",
+        "Weight in your heels",
+        "Chest up as you lower",
+        "Drive through your heels to stand"
+      ],
+      "default_tempo": "2-0-2",
+      "unit": "reps"
+    },
+    {
+      "id": "push-up",
+      "name": "Push-Up",
+      "equipment": "none",
+      "muscle_groups": ["chest", "triceps", "shoulders", "core"],
+      "demo_asset": "exercises/push-up.gif",
+      "cues": [
+        "Hands just wider than shoulder-width",
+        "Body in a straight line from head to heels",
+        "Lower chest to the floor with control",
+        "Push back to start and repeat"
+      ],
+      "default_tempo": "2-1-1",
+      "unit": "reps"
+    },
+    {
+      "id": "glute-bridge",
+      "name": "Glute Bridge",
+      "equipment": "none",
+      "muscle_groups": ["glutes", "hamstrings", "core"],
+      "demo_asset": "exercises/glute-bridge.gif",
+      "cues": [
+        "Lie on your back, feet flat, knees bent",
+        "Drive your hips up toward the ceiling",
+        "Squeeze your glutes at the top",
+        "Lower slowly and repeat"
+      ],
+      "default_tempo": "1-2-2",
+      "unit": "reps"
+    },
+    {
+      "id": "plank",
+      "name": "Plank Hold",
+      "equipment": "none",
+      "muscle_groups": ["core", "shoulders", "glutes"],
+      "demo_asset": "exercises/plank.gif",
+      "cues": [
+        "Forearms on the ground, elbows under shoulders",
+        "Body in a straight line",
+        "Brace your core like you're about to be poked",
+        "Breathe steadily"
+      ],
+      "default_tempo": "steady",
+      "unit": "seconds"
+    },
+    {
+      "id": "lunge",
+      "name": "Reverse Lunge",
+      "equipment": "none",
+      "muscle_groups": ["quads", "glutes", "hamstrings", "core"],
+      "demo_asset": "exercises/lunge.gif",
+      "cues": [
+        "Stand tall, step one foot back",
+        "Lower your back knee toward the floor",
+        "Front knee stays over your ankle",
+        "Push through your front heel to return"
+      ],
+      "default_tempo": "2-0-2",
+      "unit": "reps"
+    },
+    {
+      "id": "mountain-climber",
+      "name": "Mountain Climber",
+      "equipment": "none",
+      "muscle_groups": ["core", "shoulders", "hip-flexors"],
+      "demo_asset": "exercises/mountain-climber.gif",
+      "cues": [
+        "Start in a high plank position",
+        "Drive knees to your chest alternating",
+        "Hips stay level — don't let them bounce",
+        "Control the pace, breathe"
+      ],
+      "default_tempo": "steady",
+      "unit": "seconds"
+    },
+    {
+      "id": "jumping-jack",
+      "name": "Jumping Jack",
+      "equipment": "none",
+      "muscle_groups": ["full-body", "cardiovascular"],
+      "demo_asset": "exercises/jumping-jack.gif",
+      "cues": [
+        "Start feet together, arms at your sides",
+        "Jump feet wide as you raise arms overhead",
+        "Return to start",
+        "Keep a soft bend in your knees"
+      ],
+      "default_tempo": "steady",
+      "unit": "seconds"
+    },
+    {
+      "id": "high-knee",
+      "name": "High Knee March",
+      "equipment": "none",
+      "muscle_groups": ["hip-flexors", "core", "cardiovascular"],
+      "demo_asset": "exercises/high-knee.gif",
+      "cues": [
+        "March in place, driving knees above waist",
+        "Pump your arms in rhythm",
+        "Stay light on your feet",
+        "Keep your core braced"
+      ],
+      "default_tempo": "steady",
+      "unit": "seconds"
+    },
+    {
+      "id": "tricep-dip",
+      "name": "Chair Dip",
+      "equipment": "none",
+      "muscle_groups": ["triceps", "shoulders"],
+      "demo_asset": "exercises/tricep-dip.gif",
+      "cues": [
+        "Hands gripping the edge of a chair or step",
+        "Feet extended forward, legs straight",
+        "Lower until elbows reach 90°",
+        "Push back up through your palms"
+      ],
+      "default_tempo": "2-0-1",
+      "unit": "reps"
+    },
+    {
+      "id": "bicycle-crunch",
+      "name": "Bicycle Crunch",
+      "equipment": "none",
+      "muscle_groups": ["core", "obliques"],
+      "demo_asset": "exercises/bicycle-crunch.gif",
+      "cues": [
+        "Lie on your back, hands lightly behind your head",
+        "Bring your right elbow to your left knee",
+        "Extend the right leg out at the same time",
+        "Alternate sides with control — no yanking"
+      ],
+      "default_tempo": "controlled",
+      "unit": "reps"
+    },
+    {
+      "id": "wall-sit",
+      "name": "Wall Sit",
+      "equipment": "none",
+      "muscle_groups": ["quads", "glutes"],
+      "demo_asset": "exercises/wall-sit.gif",
+      "cues": [
+        "Back flat against the wall",
+        "Slide down until thighs are parallel to the floor",
+        "Knees directly over ankles",
+        "Breathe and hold"
+      ],
+      "default_tempo": "steady",
+      "unit": "seconds"
+    },
+    {
+      "id": "superman",
+      "name": "Superman",
+      "equipment": "none",
+      "muscle_groups": ["lower-back", "glutes", "shoulders"],
+      "demo_asset": "exercises/superman.gif",
+      "cues": [
+        "Lie face down, arms extended overhead",
+        "Lift your chest, arms, and legs off the floor simultaneously",
+        "Squeeze your shoulder blades together",
+        "Hold briefly, then lower with control"
+      ],
+      "default_tempo": "1-2-2",
+      "unit": "reps"
+    },
+    {
+      "id": "inchworm",
+      "name": "Inchworm",
+      "equipment": "none",
+      "muscle_groups": ["core", "hamstrings", "shoulders"],
+      "demo_asset": "exercises/inchworm.gif",
+      "cues": [
+        "Stand tall, hinge forward and touch the floor",
+        "Walk your hands out to a plank position",
+        "Walk your hands back to your feet",
+        "Stand up and repeat"
+      ],
+      "default_tempo": "controlled",
+      "unit": "reps"
+    },
+    {
+      "id": "dead-bug",
+      "name": "Dead Bug",
+      "equipment": "none",
+      "muscle_groups": ["core", "lower-back"],
+      "demo_asset": "exercises/dead-bug.gif",
+      "cues": [
+        "Lie on your back, arms straight up, knees at 90°",
+        "Lower your right arm and left leg toward the floor",
+        "Keep your lower back pressed into the ground",
+        "Return and alternate sides"
+      ],
+      "default_tempo": "controlled",
+      "unit": "reps"
+    },
+    {
+      "id": "step-up",
+      "name": "Step-Up",
+      "equipment": "none",
+      "muscle_groups": ["quads", "glutes", "hamstrings"],
+      "demo_asset": "exercises/step-up.gif",
+      "cues": [
+        "Place your full foot on the step or platform",
+        "Drive through your heel to step up",
+        "Bring the other foot up to meet it",
+        "Step back down with control"
+      ],
+      "default_tempo": "1-0-2",
+      "unit": "reps"
+    }
+  ]
+}

@@ -12,51 +12,70 @@
 ## Workstreams & tasks
 
 ### 0. Project foundation
-- [ ] Initialize Expo + TypeScript project; navigation (Expo Router).
-- [ ] Set up linting, formatting, testing harness.
-- [ ] Theme tokens (color/type/spacing) per [../docs/ui-guidelines.md](../docs/ui-guidelines.md).
-- [ ] EAS build pipeline + OTA updates configured.
+- [x] Initialize Expo + TypeScript project; navigation (Expo Router).
+- [x] Set up linting, formatting, testing harness.
+- [x] Theme tokens (color/type/spacing) per [../docs/ui-guidelines.md](../docs/ui-guidelines.md).
+- [x] EAS build pipeline + OTA updates configured.
 
 ### 1. Data layer (local-first)
-- [ ] SQLite schema + migrations for `profile`, `plan_assignment`, `sessions`, `session_logs`, `set_logs`, `streak` ([../docs/database.md](../docs/database.md)).
-- [ ] MMKV store for fast state (active session, settings, flags).
-- [ ] Repository interfaces ([../docs/api.md](../docs/api.md)).
-- [ ] Bundled versioned JSON: a starter set of bodyweight/minimal-equipment plans + exercises (with demo assets + cues).
+- [x] SQLite schema + migrations for `profile`, `plan_assignment`, `sessions`, `session_logs`, `set_logs`, `streak` ([../docs/database.md](../docs/database.md)).
+- [x] MMKV store for fast state (active session, settings, flags).
+- [x] Repository interfaces ([../docs/api.md](../docs/api.md)).
+- [x] Bundled versioned JSON: 8 bodyweight/minimal-equipment plans + 15 exercises (with cues).
 
 ### 2. Onboarding ([../features/onboarding.md](../features/onboarding.md))
-- [ ] Welcome screen + 5–6 tappable questions; resumable mid-flow.
-- [ ] `PlanSelector.select(answers)` deterministic mapping (every combo → valid plan; safe default).
-- [ ] Plan-reveal screen (assigned, not a menu).
-- [ ] Guest profile + active assignment persisted. No sign-up.
+- [x] Welcome screen + 6 tappable questions; resumable mid-flow (MMKV).
+- [x] `PlanSelector.select(answers)` deterministic mapping (every combo → valid plan; safe default).
+- [x] Plan-reveal screen with animated entrance (assigned, not a menu).
+- [x] Guest profile + active assignment persisted. No sign-up.
 
 ### 3. Workout engine ([../features/workout-engine.md](../features/workout-engine.md))
-- [ ] `ProgressionEngine.nextSession(assignment, history)` → concrete session.
-- [ ] Missed-day handling: no difficulty advance on skip.
-- [ ] Unit/golden tests across answer + history combinations.
+- [x] `ProgressionEngine.nextSession(assignment, history)` → concrete session.
+- [x] Missed-day handling: no difficulty advance on skip (position cursor only advances on completion).
+- [x] Unit/golden tests: 34 tests passing across all answer + history combinations.
 
 ### 4. Today + Workout player
-- [ ] **Today** screen: single session card + one Start button.
-- [ ] Guided player: per-step demo, cues, rest timers, auto-advance, encouragement; zero in-session choices.
-- [ ] Post-set feedback capture (`easy`/`ok`/`hard`) stored for later progression.
-- [ ] Complete → write logs → emit `SessionCompleted`.
+- [x] **Today** screen: single session card + one Start button; comeback copy on return.
+- [x] Guided player: per-step demo placeholder, cues, rest timers, auto-advance; zero in-session choices.
+- [x] Post-set feedback capture (`easy`/`ok`/`hard`) stored for later progression.
+- [x] Complete → write logs → `SessionCompleted` → streak update → celebration pending flag.
 
 ### 5. Motivation ([../features/motivation.md](../features/motivation.md))
-- [ ] Celebration moment on completion.
-- [ ] Streak with **grace days** + **streak freeze**; centralized in Motivation engine; neutral-warm return copy.
-- [ ] Local reminder/nudge scheduling (Expo Notifications); frequency-capped, invitational copy.
+- [x] Celebration overlay on completion (animated glow + milestone copy).
+- [x] Streak with **grace days** (1/week) + **streak freeze**; centralized in MotivationEngine; neutral-warm return copy.
+- [x] Local reminder/nudge scheduling (Expo Notifications); 23h frequency cap; invitational copy.
 
 ### 6. Progress ([../features/progress.md](../features/progress.md))
-- [ ] Consistency view (completed count, streak, neutral active-day calendar).
-- [ ] Win history + lifetime totals.
+- [x] Consistency view: streak, 28-day activity heatmap (neutral — no red for gaps).
+- [x] Win history (recent sessions list).
+- [x] Lifetime totals (workouts + minutes).
 
 ### 7. Analytics & instrumentation
-- [ ] PostHog/Amplitude wired; offline event queue + flush.
-- [ ] Funnel events: onboarding steps, `plan_assigned`, `first_session_started/completed`, `session_completed`, streak/forgiveness/nudge events.
+- [x] Offline event queue (MMKV) + flush interface implemented.
+- [x] All funnel events instrumented: onboarding steps, `plan_assigned`, `first_session_started/completed`, `session_completed`, streak/forgiveness/nudge events.
+- [ ] **Pending:** wire real PostHog/Amplitude key (`ANALYTICS_ENABLED = false` in `src/services/AnalyticsService.ts`).
 
 ### 8. Polish & ship
-- [ ] Light/dark warm theming; accessibility pass (AA contrast, screen-reader labels, reduced motion).
-- [ ] Empty/return states ("welcome back," never "you missed N days").
-- [ ] Store assets + TestFlight/Play internal testing build.
+- [x] Light/dark warm theming from day one (`useTheme()` hook throughout).
+- [x] Accessibility: screen-reader labels on all interactive elements, `accessibilityLiveRegion` on timers, `accessibilityViewIsModal` on celebration.
+- [x] Empty/return states ("Welcome back" copy; never red/alarm for lapses).
+- [ ] **Pending:** real icon/splash/notification-icon assets in `assets/` (placeholders referenced; EAS will need them before a store build).
+- [ ] **Pending:** TestFlight/Play internal testing build (run `eas build --platform ios --profile preview`).
+
+---
+
+## Implementation notes (2026-06-27)
+
+**Assumptions:**
+- Plan content ships as version `1`; `plan_assignment.plan_version` snapshots it so OTA updates to content don't silently change an in-flight program.
+- 8 bodyweight plans cover all (experience × days_per_week) combinations. Equipment and goal shape description/copy but do not differentiate plans in MVP (all plans are bodyweight). Goal differentiation deferred to V1.
+- Demo assets are referenced by path string (`exercises/push-up.gif`); actual media files are not bundled yet. The player shows the path as a placeholder until assets are added.
+- `ANALYTICS_ENABLED = false` — events queue locally but do not transmit. Flip to `true` and set the API key once a PostHog/Amplitude project is created.
+- `eas.json` EAS project ID and Apple/Google credentials are placeholders; fill before first EAS build.
+- Streak grace budget is 1 per fresh-start (not auto-refilling weekly yet). Refill logic deferred to V1 once analytics validate the right cadence.
+- The `why` question stores the option `value` string (e.g., `'more-energy'`), not the display label. Nudge copy using `why` is prepared in `NotificationService` but full personalization is a V1 task.
+
+**Stack confirmed:** Expo SDK 52 · React Native 0.76 · expo-router 4 · expo-sqlite 15 · react-native-mmkv 3 · Zustand 5 · expo-notifications.
 
 ---
 

@@ -1,4 +1,4 @@
-# Ember — working title
+# Nudge
 
 > *"We'll handle the plan. You just show up."*
 
@@ -6,7 +6,7 @@ A mobile fitness app for **the Serial Restarter** — people who genuinely want 
 
 ## What makes it different
 
-Most fitness apps are passive ledgers that demand the discipline our user doesn't have. Ember is the opposite:
+Most fitness apps are passive ledgers that demand the discipline our user doesn't have. Nudge is the opposite:
 
 - **Opinionated** — it picks the plan *for* you. No browsing, no choosing.
 - **Zero-decision** — one clear next action per screen; no in-workout choices.
@@ -59,4 +59,4 @@ Most fitness apps are passive ledgers that demand the discipline our user doesn'
 
 ## Naming
 
-Working title is **Ember** (the small glow of motivation you keep alive). Shortlist: **Nudge, Ember, Momentum, Onward, Stride**. See [vision.md](docs/vision.md#naming) for the full list and rationale.
+The name is **Nudge** — a small, friendly push to show up when motivation is low. (Earlier shortlist: Nudge, Ember, Momentum, Onward, Stride. See [vision.md](docs/vision.md#naming) for the full list and rationale.)
